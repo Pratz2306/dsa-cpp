@@ -5,7 +5,8 @@ int main(){
     string s = "Pratik";
     cout << s[4]<<endl;
     s[4]= 'a';
-    cout << s<<endl;;
+    cout << s<<endl;
+    cout << s.size()<<endl;
     return 0;
 }
 
